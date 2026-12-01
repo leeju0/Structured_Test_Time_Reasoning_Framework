@@ -9,14 +9,6 @@ Recent advances in language model reasoning have largely relied on frontier LLMs
 
 ---
 
-## 🔜 Upcoming release
-- **Wiki-based web search** (Wikipedia/web search integration)
-- **RAG-based memory search** (retrieval over a persistent memory store)
-
-An extended version including the features above will be released soon.
-
----
-
 ## 🚀 Quick Start
 
 ### 1. Environment Setup
@@ -256,5 +248,13 @@ Answer: Paris
 Response Complete
 ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
 ```
+
+---
+
+## 🔜 Upcoming release
+- **Wiki-based web search** (Wikipedia/web search integration)
+- **RAG-based memory search** (retrieval over a persistent memory store)
+
+An extended version including the features above will be released soon.
 
 ---
